@@ -1,0 +1,121 @@
+[
+    {
+        "name": "raheem",
+        "preferences": {
+            "education_level": "Undergraduate",
+            "stream": null,
+            "interests": [
+                "Coding",
+                "Business",
+                "AI/ML"
+            ],
+            "favorite_subject": "Mathematics",
+            "skills": {
+                "coding": 5,
+                "math": 5,
+                "communication": 3,
+                "creativity": 3
+            },
+            "work_style": "Flexible/Remote",
+            "career_goals": [
+                "Innovation",
+                "Work-life balance"
+            ]
+        },
+        "predicted_career": [
+            "Data Scientist",
+            "Entrepreneur",
+            "Business Analyst",
+            "Machine Learning Engineer",
+            "Product Manager"
+        ]
+    },
+    {
+        "name": "rahmath",
+        "preferences": {
+            "education_level": "Undergraduate",
+            "stream": null,
+            "interests": [
+                "Mathematics",
+                "Business"
+            ],
+            "favorite_subject": "Mathematics",
+            "skills": {
+                "coding": 5,
+                "math": 5,
+                "communication": 5,
+                "creativity": 5
+            },
+            "work_style": "Independent",
+            "career_goals": [
+                "Innovation"
+            ]
+        },
+        "predicted_career": [
+            "Product Manager",
+            "Statistician",
+            "Business Analyst",
+            "Entrepreneur",
+            "Actuary"
+        ]
+    },
+    {
+        "name": "mir",
+        "preferences": {
+            "education_level": "Undergraduate",
+            "stream": null,
+            "interests": [
+                "Business",
+                "Coding"
+            ],
+            "favorite_subject": "Computer Science",
+            "skills": {
+                "coding": 5,
+                "math": 5,
+                "communication": 5,
+                "creativity": 5
+            },
+            "work_style": "Independent",
+            "career_goals": [
+                "High salary",
+                "Job security"
+            ]
+        },
+        "predicted_career": [
+            "Business Analyst",
+            "Product Manager",
+            "Entrepreneur",
+            "Data Scientist",
+            "Software Engineer"
+        ]
+    },
+    {
+        "name": "Roman",
+        "preferences": {
+            "education_level": "Undergraduate",
+            "stream": null,
+            "interests": [
+                "Coding"
+            ],
+            "favorite_subject": "Mathematics",
+            "skills": {
+                "coding": 5,
+                "math": 5,
+                "communication": 5,
+                "creativity": 5
+            },
+            "work_style": "Independent",
+            "career_goals": [
+                "Leadership",
+                "Continuous learning"
+            ]
+        },
+        "predicted_career": [
+            "Software Engineer",
+            "Entrepreneur",
+            "Business Analyst",
+            "Data Scientist",
+            "Product Manager"
+        ]
+    }
+]
